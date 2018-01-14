@@ -1,6 +1,7 @@
 from the url below.
 
 https://app.vagrantup.com/bento/boxes/centos-7.4
+
 install php7.1
 ```
 yum install epel-release
